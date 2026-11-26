@@ -1,285 +1,169 @@
-// ==========================================
-// HUGO PINTA – Portfolio JavaScript
-// Language switcher, mobile menu, animations
-// ==========================================
+/* ==========================================================================
+   Hugo Pinta – Kevyt JavaScript (kielivalitsin & mobiilivalikko)
+   ========================================================================== */
 
-// ---------- TRANSLATIONS ----------
 const translations = {
   fi: {
-    'nav.about': 'Tietoa',
-    'nav.skills': 'Osaaminen',
     'nav.projects': 'Projektit',
     'nav.background': 'Tausta',
     'nav.contact': 'Yhteystiedot',
-    'hero.badge': 'Avoin kesäharjoittelulle 2027',
-    'hero.title': 'Hugo Pinta',
-    'hero.subtitle': 'Kauppatieteet (Strateginen rahoitus) · Rahoitus & Uudet Teknologiat',
-    'hero.description': 'Opiskelen kauppatieteitä LUT-yliopistossa pääaineenani strateginen rahoitus. Yhdistän analyyttisen rahoitusosaamisen, kiinnostuksen uusiin teknologioihin sekä tavoitteellisen joukkueurheilutaustan. Etsin parhaillaan ensi kesäksi harjoittelupaikkaa rahoituksen, analyysin tai liiketoiminnan parista.',
-    'hero.cta': 'Ota yhteyttä',
-    'hero.cv': 'Lataa CV (PDF)',
-    'about.label': 'Koulutus & Profiili',
-    'about.title': 'Analyyttinen ote. Strateginen ajattelu.',
-    'about.desc': 'Rakennan osaamistani yhdistämällä akateemisen rahoituskoulutuksen, käytännön markkinatuntemuksen ja modernin teknologiatyökalupakin.',
-    'about.edu.title': 'LUT-yliopisto',
-    'about.edu.subtitle': 'Lappeenrannan–Lahden teknillinen yliopisto',
-    'about.edu.detail': 'Kauppatieteiden kandidaatti / maisteri',
-    'about.edu.major': 'Pääaine: Strateginen rahoitus',
-    'about.interests.title': 'Kiinnostuksen kohteet',
-    'about.interests.i1': 'Strateginen rahoitus & arvonmääritys',
-    'about.interests.i2': 'Osakesijoittaminen & markkinat',
-    'about.interests.i3': 'Data-analytiikka & uudet teknologiat',
-    'about.interests.i4': 'Yrittäjyys & liiketoiminnan kehitys',
-    'about.goal.title': 'Tavoite kesä 2027',
-    'about.goal.body': 'Etsin harjoittelupaikkaa rahoituksen, analyysin tai liiketoiminnan kehityksen parista. Erityisesti varainhoito, yritysrahoitus, konsultointi ja fintech kiinnostavat.',
-    'skills.label': 'Osaaminen',
-    'skills.title': 'Taidot & Työkalut',
-    'skills.desc': 'Yhdistän liiketaloudellisen pohjan teknisiin työkaluihin ja pehmeisiin taitoihin.',
-    'skills.cat1.title': 'Rahoitus & Analyysi',
-    'skills.cat1.s1': 'Talousmallinnus & Excel',
-    'skills.cat1.s2': 'Arvonmääritys (DCF, vertailuanalyysi)',
-    'skills.cat1.s3': 'Osakeanalyysi',
-    'skills.cat1.s4': 'Makrotalouden analyysi',
-    'skills.cat1.s5': 'Strateginen rahoitus',
-    'skills.cat2.title': 'Teknologia & Data',
-    'skills.cat2.s1': 'Data-analytiikka',
-    'skills.cat2.s2': 'Python & Automaatiot',
-    'skills.cat2.s3': 'Uudet teknologiat / AI',
-    'skills.cat2.s4': 'Git & GitHub',
-    'skills.cat2.s5': 'Web-kehitys (HTML/CSS/JS)',
-    'skills.cat3.title': 'Tiimityö & Johtajuus',
-    'skills.cat3.s1': 'Tiimityö & kommunikaatio',
-    'skills.cat3.s2': 'Paineensietokyky',
-    'skills.cat3.s3': 'Analyyttinen ongelmanratkaisu',
-    'skills.cat3.s4': 'Johtajuus & vastuunotto',
-    'skills.cat3.s5': 'Suomi / Englanti / Ruotsi',
-    'projects.label': 'Projektit',
-    'projects.title': 'Valittuja projekteja',
-    'projects.desc': 'Rahoitus-, analyysi- ja teknologiaprojekteja, joissa olen soveltanut osaamistani käytäntöön.',
-    'projects.p1.badge': 'Hackathon',
+    'nav.menu': 'Valikko',
+
+    'hero.subtitle': 'Kauppatieteet (Strateginen rahoitus) | Rahoitus & Uudet Teknologiat',
+    'hero.lead': 'Opiskelen kauppatieteitä LUT-yliopistossa pääaineenani strateginen rahoitus. Keskityn opinnoissani ja vapaa-ajallani rahoitusanalyysiin, arvonmääritykseen sekä uusien teknologioiden hyödyntämiseen liiketoiminnassa. Etsin parhaillaan ensi kesäksi harjoittelupaikkaa rahoituksen tai liiketoiminnan kehityksen parista.',
+    'hero.ctaContact': 'Ota yhteyttä',
+    'hero.ctaCv': 'Lataa CV (PDF)',
+
+    'edu.heading': 'Koulutus & Osaaminen',
+    'edu.schoolLabel': 'Koulutus',
+    'edu.institution': 'LUT-yliopisto',
+    'edu.fullName': 'Lappeenrannan–Lahden teknillinen yliopisto',
+    'edu.degree': 'Kauppatieteet – pääaineena Strateginen rahoitus',
+
+    'skills.label': 'Keskeinen osaaminen',
+    'skills.s1': 'Talousmallinnus & Excel',
+    'skills.s2': 'Osakeanalyysi & Arvonmääritys',
+    'skills.s3': 'Data-analytiikka',
+    'skills.s4': 'Uudet teknologiat',
+
+    'projects.heading': 'Projektit',
+    'projects.intro': 'Valikoituja rahoitus-, analyysi- ja teknologiaprojekteja.',
+    'projects.toolsLabel': 'Työkalut:',
+    'projects.p1.meta': 'Hackathon · Yrityshaaste',
     'projects.p1.title': 'Since AI Hackathon – Lindströmin haaste',
-    'projects.p1.desc': 'Osallistuin tiimini kanssa Since AI Hackathon -tapahtumaan, jossa ratkoimme Lindströmin liiketoimintahaasteen. Kehitimme tekoälypohjaisen konseptin intensiivisessä tiimityössä todellisen yrityselämän tarpeisiin.',
-    'projects.p1.t2': 'Tiimityö',
-    'projects.p1.t3': 'Liiketoimintakonsepti',
-    'projects.p2.badge': 'Analyysi',
-    'projects.p2.title': 'Osakeanalyysi & arvonmääritys',
-    'projects.p2.desc': 'DCF-pohjainen arvonmääritysmalli, jolla analysoidaan julkisesti noteeratun yrityksen fundamentteja, kassavirtoja ja kasvuajureita.',
-    'projects.p2.t3': 'Tilinpäätösanalyysi',
-    'projects.p3.badge': 'Web-kehitys',
+    'projects.p1.desc': 'Tiimityönä toteutettu tekoälypohjainen konsepti ja liiketoimintaratkaisu tekstiilipalvelu- ja kiertotalousyritys Lindströmin haasteeseen.',
+    'projects.p1.tools': 'Tekoälyratkaisut, Liiketoimintamallinnus, Tiimityö',
+    'projects.p2.meta': 'Rahoitus · Arvonmääritys',
+    'projects.p2.title': 'Osakeanalyysi & DCF-arvonmääritys',
+    'projects.p2.desc': 'Kassavirtapohjainen arvonmääritysmalli ja tilinpäätösanalyysi julkisesti noteeratun yhtiön kannattavuuden, riskien ja arvostustason arviointiin.',
+    'projects.p2.tools': 'Excel, Python, Tilinpäätösanalyysi',
+    'projects.p3.meta': 'Teknologia · Web-kehitys',
     'projects.p3.title': 'Henkilökohtainen portfolio',
-    'projects.p3.desc': 'Moderni, responsiivinen portfoliosivusto kielivalitsimella. Suunniteltu ja rakennettu AI-avusteisella kehitysputkella, julkaistu GitHub Pagesiin.',
-    'projects.p3.t3': 'AI-avusteinen kehitys',
-    'projects.ghlink': 'Katso GitHubissa',
-    'bg.label': 'Tausta & Saavutukset',
-    'bg.title': 'Urheilu, sitoutuminen & harrastukset',
-    'bg.desc': 'Pitkä kilpaurheilutausta on opettanut pitkäjänteisyyttä, paineensietokykyä ja tiimipelaamista – ominaisuuksia, jotka tuon työelämään.',
-    'bg.floorball.title': 'Kilpasalibandy',
-    'bg.floorball.team': 'SBS Masku / SBS Wirmo -yhteisjoukkue',
-    'bg.floorball.body': 'Vuosien kilpaurheilutausta salibandyssa huipputasolla. Joukkueurheilu on opettanut vastuunottoa, nopeaa päätöksentekoa ja kykyä suoriutua paineen alla.',
-    'bg.floorball.a1': '3× SM-hopea',
-    'bg.floorball.a1y': '2019, 2022, 2023',
-    'bg.other.title': 'Muut harrastukset',
-    'bg.other.i1': 'Aktiivinen kuntosaliharjoittelu & monipuolinen urheilu',
-    'bg.other.i2': 'Pitkäjänteinen osakesijoittaminen',
-    'bg.other.i3': 'Teknologia- ja markkinauutisten seuraaminen',
-    'contact.label': 'Yhteystiedot',
-    'contact.title': 'Otetaan yhteyttä',
-    'contact.desc': 'Etsin aktiivisesti kesäharjoittelupaikkaa 2027. Kerron mielelläni lisää osaamisestani ja motivaatiostani – laita rohkeasti viestiä!',
-    'contact.email': 'Sähköposti',
-    'footer.text': 'Kauppatieteet, Strateginen rahoitus & Uudet teknologiat',
+    'projects.p3.desc': 'Käsintehty, kevyt ja responsiivinen verkkosivusto puhtaalla HTML5-, CSS- ja JavaScript-toteutuksella ilman ulkoisia kirjastoja.',
+    'projects.githubLink': 'GitHub-profiili ↗',
+    'projects.repoLink': 'Tarkastele GitHubissa ↗',
+
+    'bg.heading': 'Tausta & Muut kiinnostuksen kohteet',
+    'bg.sportsLabel': 'Kilpaurheilu',
+    'bg.sportsTitle': 'Salibandy — SBS Masku / SBS Wirmo yhteisjoukkue',
+    'bg.sportsDesc': 'Pitkä joukkueurheilutausta kilpatasolla on kehittänyt pitkäjänteisyyttä, paineensietokykyä sekä tavoitteellista toimintaa osana joukkuetta.',
+    'bg.achievementsLabel': 'Saavutukset',
+    'bg.achievementsValue': '3x SM-hopea (2019, 2022 ja 2023)',
+    'bg.leisureLabel': 'Vapaa-aika',
+    'bg.l1': 'Aktiivinen kuntosaliharjoittelu',
+    'bg.l2': 'Monipuolinen urheilu',
+    'bg.l3': 'Pitkäjänteinen osakesijoittaminen',
+
+    'contact.heading': 'Yhteystiedot',
+    'contact.intro': 'Keskustelen mielelläni ensi kesän harjoittelupaikoista ja yhteistyömahdollisuuksista.',
+    'contact.emailLabel': 'Sähköposti',
+
+    'footer.note': 'Turku · Kauppatieteet (Strateginen rahoitus)'
   },
   en: {
-    'nav.about': 'About',
-    'nav.skills': 'Skills',
     'nav.projects': 'Projects',
     'nav.background': 'Background',
     'nav.contact': 'Contact',
-    'hero.badge': 'Open for Summer Internship 2027',
-    'hero.title': 'Hugo Pinta',
-    'hero.subtitle': 'Business Administration (Strategic Finance) · Finance & New Technologies',
-    'hero.description': 'I study Business Administration at LUT University, majoring in Strategic Finance. I combine analytical financial expertise, a passion for new technologies, and a competitive team sports background. Currently seeking a summer internship in finance, analysis, or business development.',
-    'hero.cta': 'Get in touch',
-    'hero.cv': 'Download CV (PDF)',
-    'about.label': 'Education & Profile',
-    'about.title': 'Analytical mindset. Strategic thinking.',
-    'about.desc': 'Building my expertise by combining academic finance education, practical market knowledge, and a modern technology toolkit.',
-    'about.edu.title': 'LUT University',
-    'about.edu.subtitle': 'Lappeenranta–Lahti University of Technology',
-    'about.edu.detail': 'B.Sc. / M.Sc. in Business Administration',
-    'about.edu.major': 'Major: Strategic Finance',
-    'about.interests.title': 'Areas of Interest',
-    'about.interests.i1': 'Strategic finance & valuation',
-    'about.interests.i2': 'Equity investing & capital markets',
-    'about.interests.i3': 'Data analytics & new technologies',
-    'about.interests.i4': 'Entrepreneurship & business development',
-    'about.goal.title': 'Goal: Summer 2027',
-    'about.goal.body': 'Seeking an internship in finance, analysis, or business development. Particularly interested in asset management, corporate finance, consulting, and fintech.',
-    'skills.label': 'Skills',
-    'skills.title': 'Skills & Tools',
-    'skills.desc': 'Combining a business foundation with technical tools and soft skills.',
-    'skills.cat1.title': 'Finance & Analysis',
-    'skills.cat1.s1': 'Financial Modeling & Excel',
-    'skills.cat1.s2': 'Valuation (DCF, Comparable Analysis)',
-    'skills.cat1.s3': 'Equity Analysis',
-    'skills.cat1.s4': 'Macroeconomic Analysis',
-    'skills.cat1.s5': 'Strategic Finance',
-    'skills.cat2.title': 'Technology & Data',
-    'skills.cat2.s1': 'Data Analytics',
-    'skills.cat2.s2': 'Python & Automation',
-    'skills.cat2.s3': 'New Technologies / AI',
-    'skills.cat2.s4': 'Git & GitHub',
-    'skills.cat2.s5': 'Web Development (HTML/CSS/JS)',
-    'skills.cat3.title': 'Teamwork & Leadership',
-    'skills.cat3.s1': 'Teamwork & Communication',
-    'skills.cat3.s2': 'Performing Under Pressure',
-    'skills.cat3.s3': 'Analytical Problem Solving',
-    'skills.cat3.s4': 'Leadership & Accountability',
-    'skills.cat3.s5': 'Finnish / English / Swedish',
-    'projects.label': 'Projects',
-    'projects.title': 'Selected Projects',
-    'projects.desc': 'Finance, analysis, and technology projects where I have applied my skills in practice.',
-    'projects.p1.badge': 'Hackathon',
+    'nav.menu': 'Menu',
+
+    'hero.subtitle': 'Business Administration (Strategic Finance) | Finance & New Technologies',
+    'hero.lead': 'I study Business Administration at LUT University, majoring in Strategic Finance. In my studies and free time, I focus on financial analysis, valuation, and applying new technologies in business. I am currently seeking a summer internship in finance or business development.',
+    'hero.ctaContact': 'Contact me',
+    'hero.ctaCv': 'Download CV (PDF)',
+
+    'edu.heading': 'Education & Core Competencies',
+    'edu.schoolLabel': 'Education',
+    'edu.institution': 'LUT University',
+    'edu.fullName': 'Lappeenranta–Lahti University of Technology',
+    'edu.degree': 'Business Administration – Major in Strategic Finance',
+
+    'skills.label': 'Core Competencies',
+    'skills.s1': 'Financial Modeling & Excel',
+    'skills.s2': 'Equity Analysis & Valuation',
+    'skills.s3': 'Data Analytics',
+    'skills.s4': 'New Technologies',
+
+    'projects.heading': 'Projects',
+    'projects.intro': 'Selected projects in finance, analysis, and technology.',
+    'projects.toolsLabel': 'Tools:',
+    'projects.p1.meta': 'Hackathon · Corporate Challenge',
     'projects.p1.title': 'Since AI Hackathon – Lindström Challenge',
-    'projects.p1.desc': 'Participated with my team in the Since AI Hackathon, where we tackled a business challenge by Lindström. We developed an AI-powered concept through intensive teamwork to address real-world business needs.',
-    'projects.p1.t2': 'Teamwork',
-    'projects.p1.t3': 'Business Concept',
-    'projects.p2.badge': 'Analysis',
-    'projects.p2.title': 'Equity Analysis & Valuation',
-    'projects.p2.desc': 'A DCF-based valuation model for analyzing a publicly listed company\'s fundamentals, cash flows, and growth drivers.',
-    'projects.p2.t3': 'Financial Statement Analysis',
-    'projects.p3.badge': 'Web Development',
+    'projects.p1.desc': 'An AI-based concept and business solution developed as a team for textile services and circular economy company Lindström.',
+    'projects.p1.tools': 'AI Solutions, Business Modeling, Teamwork',
+    'projects.p2.meta': 'Finance · Valuation',
+    'projects.p2.title': 'Equity Analysis & DCF Valuation',
+    'projects.p2.desc': 'A discounted cash flow valuation model and financial statement analysis for assessing the profitability, risks, and valuation of a publicly listed company.',
+    'projects.p2.tools': 'Excel, Python, Financial Analysis',
+    'projects.p3.meta': 'Technology · Web Development',
     'projects.p3.title': 'Personal Portfolio',
-    'projects.p3.desc': 'A modern, responsive portfolio website with language switcher. Designed and built using an AI-assisted development pipeline, deployed to GitHub Pages.',
-    'projects.p3.t3': 'AI-Assisted Development',
-    'projects.ghlink': 'View on GitHub',
-    'bg.label': 'Background & Achievements',
-    'bg.title': 'Sports, dedication & hobbies',
-    'bg.desc': 'A long competitive sports career has taught me perseverance, composure under pressure, and teamwork – qualities I bring to the workplace.',
-    'bg.floorball.title': 'Competitive Floorball',
-    'bg.floorball.team': 'SBS Masku / SBS Wirmo combined team',
-    'bg.floorball.body': 'Years of competitive floorball at the elite level. Team sports have taught me accountability, quick decision-making, and the ability to perform under pressure.',
-    'bg.floorball.a1': '3× Finnish National Silver',
-    'bg.floorball.a1y': '2019, 2022, 2023',
-    'bg.other.title': 'Other Hobbies',
-    'bg.other.i1': 'Active gym training & versatile sports',
-    'bg.other.i2': 'Long-term equity investing',
-    'bg.other.i3': 'Following technology & market news',
-    'contact.label': 'Contact',
-    'contact.title': 'Let\'s connect',
-    'contact.desc': 'Actively seeking a summer internship for 2027. Happy to tell you more about my skills and motivation – don\'t hesitate to reach out!',
-    'contact.email': 'Email',
-    'footer.text': 'Business Administration, Strategic Finance & New Technologies',
+    'projects.p3.desc': 'A handcrafted, lightweight, and responsive website built with clean HTML5, CSS, and JavaScript without external frameworks.',
+    'projects.githubLink': 'GitHub Profile ↗',
+    'projects.repoLink': 'View on GitHub ↗',
+
+    'bg.heading': 'Background & Other Interests',
+    'bg.sportsLabel': 'Competitive Sports',
+    'bg.sportsTitle': 'Floorball — SBS Masku / SBS Wirmo Combined Team',
+    'bg.sportsDesc': 'A long competitive team sports background has built perseverance, composure under pressure, and goal-oriented teamwork.',
+    'bg.achievementsLabel': 'Achievements',
+    'bg.achievementsValue': '3x Finnish National Silver (2019, 2022 and 2023)',
+    'bg.leisureLabel': 'Free Time',
+    'bg.l1': 'Active gym training',
+    'bg.l2': 'Versatile sports',
+    'bg.l3': 'Long-term equity investing',
+
+    'contact.heading': 'Contact',
+    'contact.intro': 'I am happy to discuss summer internship opportunities and potential collaborations.',
+    'contact.emailLabel': 'Email',
+
+    'footer.note': 'Turku · Business Administration (Strategic Finance)'
   }
 };
 
-let currentLang = localStorage.getItem('lang') || 'fi';
+function applyLanguage(lang) {
+  const dict = translations[lang];
+  if (!dict) return;
 
-function setLanguage(lang) {
-  currentLang = lang;
   localStorage.setItem('lang', lang);
-
-  // Update HTML lang attribute
   document.documentElement.lang = lang;
 
-  // Update all translated elements
-  document.querySelectorAll('[data-i18n]').forEach(el => {
+  document.querySelectorAll('[data-i18n]').forEach((el) => {
     const key = el.getAttribute('data-i18n');
-    if (translations[lang] && translations[lang][key]) {
-      el.textContent = translations[lang][key];
+    if (dict[key]) {
+      el.textContent = dict[key];
     }
   });
 
-  // Update language toggle visual
-  document.querySelectorAll('.lang-option').forEach(opt => {
+  document.querySelectorAll('.lang-opt').forEach((opt) => {
     opt.classList.toggle('active', opt.getAttribute('data-lang') === lang);
   });
 }
 
-// ---------- LANGUAGE TOGGLE ----------
-const langToggle = document.getElementById('lang-toggle');
-if (langToggle) {
-  langToggle.addEventListener('click', () => {
-    const newLang = currentLang === 'fi' ? 'en' : 'fi';
-    setLanguage(newLang);
+// Kielivalitsin
+const langSwitch = document.getElementById('lang-switch');
+let activeLang = localStorage.getItem('lang') === 'en' ? 'en' : 'fi';
+applyLanguage(activeLang);
+
+if (langSwitch) {
+  langSwitch.addEventListener('click', () => {
+    activeLang = activeLang === 'fi' ? 'en' : 'fi';
+    applyLanguage(activeLang);
   });
 }
 
-// Initialize language on load
-setLanguage(currentLang);
+// Mobiilivalikko
+const menuToggle = document.getElementById('menu-toggle');
+const siteNav = document.getElementById('site-nav');
 
-// ---------- MOBILE MENU ----------
-const mobileToggle = document.getElementById('mobile-toggle');
-const navLinks = document.getElementById('nav-links');
-
-if (mobileToggle && navLinks) {
-  mobileToggle.addEventListener('click', () => {
-    mobileToggle.classList.toggle('open');
-    navLinks.classList.toggle('open');
-    // Prevent body scroll when menu is open
-    document.body.style.overflow = navLinks.classList.contains('open') ? 'hidden' : '';
+if (menuToggle && siteNav) {
+  menuToggle.addEventListener('click', () => {
+    const isOpen = siteNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', String(isOpen));
   });
 
-  // Close mobile menu when clicking a link
-  navLinks.querySelectorAll('a').forEach(link => {
+  siteNav.querySelectorAll('a').forEach((link) => {
     link.addEventListener('click', () => {
-      mobileToggle.classList.remove('open');
-      navLinks.classList.remove('open');
-      document.body.style.overflow = '';
+      siteNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded', 'false');
     });
   });
 }
-
-// ---------- NAVBAR SCROLL EFFECT ----------
-const navbar = document.getElementById('navbar');
-let lastScrollY = 0;
-
-window.addEventListener('scroll', () => {
-  const scrollY = window.scrollY;
-
-  // Add "scrolled" class after 50px
-  if (scrollY > 50) {
-    navbar.classList.add('scrolled');
-  } else {
-    navbar.classList.remove('scrolled');
-  }
-
-  lastScrollY = scrollY;
-}, { passive: true });
-
-// ---------- FADE IN ON SCROLL ----------
-function initFadeIn() {
-  // Add fade-in class to animated elements
-  const targets = document.querySelectorAll('.info-card, .skill-category, .project-card, .bg-card, .contact-card, .section-header');
-  targets.forEach(el => el.classList.add('fade-in'));
-
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('visible');
-        observer.unobserve(entry.target);
-      }
-    });
-  }, {
-    threshold: 0.1,
-    rootMargin: '0px 0px -40px 0px'
-  });
-
-  targets.forEach(el => observer.observe(el));
-}
-
-// ---------- SMOOTH SCROLL FOR ANCHOR LINKS ----------
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-  anchor.addEventListener('click', (e) => {
-    const target = document.querySelector(anchor.getAttribute('href'));
-    if (target) {
-      e.preventDefault();
-      const offset = navbar.offsetHeight + 16;
-      const top = target.getBoundingClientRect().top + window.scrollY - offset;
-      window.scrollTo({ top, behavior: 'smooth' });
-    }
-  });
-});
-
-// ---------- INIT ----------
-document.addEventListener('DOMContentLoaded', () => {
-  initFadeIn();
-});

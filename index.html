@@ -3,30 +3,29 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#163a28">
-  <title>Hugo Pinta – Kauppatieteet &amp; Strateginen Rahoitus</title>
+  <meta name="theme-color" content="#1B3B2B">
+  <title>Hugo Pinta – Kauppatieteet (Strateginen rahoitus)</title>
 
   <!-- SEO -->
-  <meta name="description" content="Hugo Pinta – Kauppatieteiden opiskelija (LUT-yliopisto, strateginen rahoitus). Portfolio, osaaminen ja projektit. Avoin kesäharjoittelulle 2027.">
+  <meta name="description" content="Hugo Pinta – Kauppatieteiden opiskelija LUT-yliopistossa (Strateginen rahoitus). Rahoitusanalyysi, arvonmääritys ja uudet teknologiat.">
   <meta name="author" content="Hugo Pinta">
   <meta name="robots" content="index, follow">
-  <meta name="keywords" content="Hugo Pinta, kauppatieteet, rahoitus, LUT-yliopisto, portfolio, harjoittelu, salibandy, osakeanalyysi">
   <link rel="canonical" href="https://pintahugo.github.io/hugo-website/">
 
-  <!-- Open Graph -->
+  <!-- Open Graph / Linkkijako -->
   <meta property="og:type" content="profile">
   <meta property="og:site_name" content="Hugo Pinta">
-  <meta property="og:title" content="Hugo Pinta – Kauppatieteet &amp; Strateginen Rahoitus">
-  <meta property="og:description" content="Kauppatieteiden opiskelija (LUT-yliopisto) yhdistää strategisen rahoituksen, data-analytiikan ja uudet teknologiat. Avoin kesäharjoittelulle.">
+  <meta property="og:title" content="Hugo Pinta – Kauppatieteet (Strateginen rahoitus)">
+  <meta property="og:description" content="Opiskelen kauppatieteitä LUT-yliopistossa pääaineenani strateginen rahoitus. Etsin ensi kesäksi harjoittelupaikkaa rahoituksen tai liiketoiminnan kehityksen parista.">
   <meta property="og:url" content="https://pintahugo.github.io/hugo-website/">
   <meta property="og:image" content="https://pintahugo.github.io/hugo-website/profile.jpg">
   <meta property="profile:first_name" content="Hugo">
   <meta property="profile:last_name" content="Pinta">
 
   <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Hugo Pinta – Kauppatieteet &amp; Strateginen Rahoitus">
-  <meta name="twitter:description" content="Kauppatieteiden opiskelija (LUT-yliopisto). Strateginen rahoitus, data-analytiikka &amp; uudet teknologiat.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Hugo Pinta – Kauppatieteet (Strateginen rahoitus)">
+  <meta name="twitter:description" content="Kauppatieteiden opiskelija LUT-yliopistossa. Rahoitusanalyysi, arvonmääritys ja uudet teknologiat.">
   <meta name="twitter:image" content="https://pintahugo.github.io/hugo-website/profile.jpg">
 
   <!-- Schema.org Person -->
@@ -40,10 +39,6 @@
     "url": "https://pintahugo.github.io/hugo-website/",
     "image": "https://pintahugo.github.io/hugo-website/profile.jpg",
     "jobTitle": "Kauppatieteiden opiskelija (Strateginen rahoitus)",
-    "worksFor": {
-      "@type": "Organization",
-      "name": "LUT-yliopisto"
-    },
     "alumniOf": {
       "@type": "CollegeOrUniversity",
       "name": "LUT-yliopisto",
@@ -61,344 +56,186 @@
   }
   </script>
 
-  <!-- Fonts -->
+  <!-- Typografia: Source Serif 4 (otsikot) & Inter (leipäteksti) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- ========== NAVBAR ========== -->
-  <header class="navbar" id="navbar">
-    <div class="container nav-container">
-      <a href="#" class="nav-brand">HP</a>
+  <!-- ========== YLÄPALKKI ========== -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand">Hugo Pinta</a>
 
-      <nav class="nav-links" id="nav-links">
-        <a href="#about" data-i18n="nav.about">Tietoa</a>
-        <a href="#skills" data-i18n="nav.skills">Osaaminen</a>
-        <a href="#projects" data-i18n="nav.projects">Projektit</a>
-        <a href="#background" data-i18n="nav.background">Tausta</a>
-        <a href="#contact" data-i18n="nav.contact">Yhteystiedot</a>
-      </nav>
+      <div class="header-right">
+        <nav class="site-nav" id="site-nav" aria-label="Päänavigaatio">
+          <a href="#projects" data-i18n="nav.projects">Projektit</a>
+          <a href="#background" data-i18n="nav.background">Tausta</a>
+          <a href="#contact" data-i18n="nav.contact">Yhteystiedot</a>
+        </nav>
 
-      <div class="nav-actions">
-        <!-- Language Toggle -->
-        <button class="lang-toggle" id="lang-toggle" aria-label="Vaihda kieli">
-          <span class="lang-option active" data-lang="fi">FI</span>
-          <span class="lang-divider">/</span>
-          <span class="lang-option" data-lang="en">EN</span>
-        </button>
+        <div class="header-controls">
+          <button type="button" class="lang-switch" id="lang-switch" aria-label="Vaihda kieli">
+            <span class="lang-opt active" data-lang="fi">FI</span>
+            <span class="lang-sep">/</span>
+            <span class="lang-opt" data-lang="en">EN</span>
+          </button>
 
-        <!-- Mobile Menu Toggle -->
-        <button class="mobile-toggle" id="mobile-toggle" aria-label="Avaa valikko">
-          <span class="hamburger-line"></span>
-          <span class="hamburger-line"></span>
-          <span class="hamburger-line"></span>
-        </button>
+          <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Avaa valikko">
+            <span data-i18n="nav.menu">Valikko</span>
+          </button>
+        </div>
       </div>
     </div>
   </header>
 
-  <!-- ========== HERO ========== -->
-  <section class="hero" id="hero">
-    <div class="container hero-grid">
-      <!-- Left: Text Content -->
-      <div class="hero-text">
-        <div class="hero-badge">
-          <span class="badge-dot"></span>
-          <span data-i18n="hero.badge">Avoin kesäharjoittelulle 2027</span>
-        </div>
-        <h1 class="hero-title" data-i18n="hero.title">Hugo Pinta</h1>
-        <p class="hero-subtitle" data-i18n="hero.subtitle">Kauppatieteet (Strateginen rahoitus) · Rahoitus &amp; Uudet Teknologiat</p>
-        <p class="hero-description" data-i18n="hero.description">Opiskelen kauppatieteitä LUT-yliopistossa pääaineenani strateginen rahoitus. Yhdistän analyyttisen rahoitusosaamisen, kiinnostuksen uusiin teknologioihin sekä tavoitteellisen joukkueurheilutaustan. Etsin parhaillaan ensi kesäksi harjoittelupaikkaa rahoituksen, analyysin tai liiketoiminnan parista.</p>
-        <div class="hero-actions">
-          <a href="#contact" class="btn btn-primary" data-i18n="hero.cta">Ota yhteyttä</a>
-          <a href="cv.pdf" class="btn btn-outline" target="_blank">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-            <span data-i18n="hero.cv">Lataa CV (PDF)</span>
-          </a>
-        </div>
-      </div>
-
-      <!-- Right: Profile Photo -->
-      <div class="hero-visual">
-        <div class="profile-frame">
-          <img src="profile.jpg" alt="Hugo Pinta – Profiilikuva" class="profile-img" width="360" height="360">
-          <div class="profile-glow"></div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Scroll indicator -->
-    <div class="scroll-indicator">
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
-    </div>
-  </section>
-
-  <!-- ========== ABOUT / EDUCATION ========== -->
-  <section class="section" id="about">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-label" data-i18n="about.label">Koulutus &amp; Profiili</span>
-        <h2 class="section-title" data-i18n="about.title">Analyyttinen ote. Strateginen ajattelu.</h2>
-        <p class="section-desc" data-i18n="about.desc">Rakennan osaamistani yhdistämällä akateemisen rahoituskoulutuksen, käytännön markkinatuntemuksen ja modernin teknologiatyökalupakin.</p>
-      </div>
-
-      <div class="about-grid">
-        <!-- Education Card -->
-        <div class="info-card education-card">
-          <div class="card-icon">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 1.657 2.686 3 6 3s6-1.343 6-3v-5"/></svg>
-          </div>
-          <h3 data-i18n="about.edu.title">LUT-yliopisto</h3>
-          <p class="card-subtitle" data-i18n="about.edu.subtitle">Lappeenrannan–Lahden teknillinen yliopisto</p>
-          <p class="card-detail" data-i18n="about.edu.detail">Kauppatieteiden kandidaatti / maisteri</p>
-          <span class="card-highlight" data-i18n="about.edu.major">Pääaine: Strateginen rahoitus</span>
-        </div>
-
-        <!-- Interests Card -->
-        <div class="info-card interests-card">
-          <div class="card-icon">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-          </div>
-          <h3 data-i18n="about.interests.title">Kiinnostuksen kohteet</h3>
-          <ul class="interest-list">
-            <li data-i18n="about.interests.i1">Strateginen rahoitus &amp; arvonmääritys</li>
-            <li data-i18n="about.interests.i2">Osakesijoittaminen &amp; markkinat</li>
-            <li data-i18n="about.interests.i3">Data-analytiikka &amp; uudet teknologiat</li>
-            <li data-i18n="about.interests.i4">Yrittäjyys &amp; liiketoiminnan kehitys</li>
-          </ul>
-        </div>
-
-        <!-- Goal Card -->
-        <div class="info-card goal-card">
-          <div class="card-icon">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-          </div>
-          <h3 data-i18n="about.goal.title">Tavoite kesä 2027</h3>
-          <p class="card-body" data-i18n="about.goal.body">Etsin harjoittelupaikkaa rahoituksen, analyysin tai liiketoiminnan kehityksen parista. Erityisesti varainhoito, yritysrahoitus, konsultointi ja fintech kiinnostavat.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========== SKILLS ========== -->
-  <section class="section section-alt" id="skills">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-label" data-i18n="skills.label">Osaaminen</span>
-        <h2 class="section-title" data-i18n="skills.title">Taidot &amp; Työkalut</h2>
-        <p class="section-desc" data-i18n="skills.desc">Yhdistän liiketaloudellisen pohjan teknisiin työkaluihin ja pehmeisiin taitoihin.</p>
-      </div>
-
-      <div class="skills-grid">
-        <div class="skill-category">
-          <h3 class="skill-category-title">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
-            <span data-i18n="skills.cat1.title">Rahoitus &amp; Analyysi</span>
-          </h3>
-          <div class="skill-tags">
-            <span class="skill-tag" data-i18n="skills.cat1.s1">Talousmallinnus &amp; Excel</span>
-            <span class="skill-tag" data-i18n="skills.cat1.s2">Arvonmääritys (DCF, vertailuanalyysi)</span>
-            <span class="skill-tag" data-i18n="skills.cat1.s3">Osakeanalyysi</span>
-            <span class="skill-tag" data-i18n="skills.cat1.s4">Makrotalouden analyysi</span>
-            <span class="skill-tag" data-i18n="skills.cat1.s5">Strateginen rahoitus</span>
+  <main>
+    <!-- ========== HERO / ESITTELY ========== -->
+    <section class="section section-white hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1 class="hero-name">Hugo Pinta</h1>
+          <p class="hero-subtitle" data-i18n="hero.subtitle">Kauppatieteet (Strateginen rahoitus) | Rahoitus &amp; Uudet Teknologiat</p>
+          <p class="hero-lead" data-i18n="hero.lead">Opiskelen kauppatieteitä LUT-yliopistossa pääaineenani strateginen rahoitus. Keskityn opinnoissani ja vapaa-ajallani rahoitusanalyysiin, arvonmääritykseen sekä uusien teknologioiden hyödyntämiseen liiketoiminnassa. Etsin parhaillaan ensi kesäksi harjoittelupaikkaa rahoituksen tai liiketoiminnan kehityksen parista.</p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary" data-i18n="hero.ctaContact">Ota yhteyttä</a>
+            <a href="cv.pdf" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" data-i18n="hero.ctaCv">Lataa CV (PDF)</a>
           </div>
         </div>
 
-        <div class="skill-category">
-          <h3 class="skill-category-title">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
-            <span data-i18n="skills.cat2.title">Teknologia &amp; Data</span>
-          </h3>
-          <div class="skill-tags">
-            <span class="skill-tag" data-i18n="skills.cat2.s1">Data-analytiikka</span>
-            <span class="skill-tag" data-i18n="skills.cat2.s2">Python &amp; Automaatiot</span>
-            <span class="skill-tag" data-i18n="skills.cat2.s3">Uudet teknologiat / AI</span>
-            <span class="skill-tag" data-i18n="skills.cat2.s4">Git &amp; GitHub</span>
-            <span class="skill-tag" data-i18n="skills.cat2.s5">Web-kehitys (HTML/CSS/JS)</span>
+        <figure class="hero-portrait">
+          <img src="profile.jpg" alt="Hugo Pinta" width="768" height="1024">
+        </figure>
+      </div>
+    </section>
+
+    <!-- ========== KOULUTUS & OSAAMINEN ========== -->
+    <section class="section section-beige" id="education">
+      <div class="container">
+        <h2 class="section-heading" data-i18n="edu.heading">Koulutus &amp; Osaaminen</h2>
+
+        <div class="two-col-grid">
+          <div class="editorial-block">
+            <h3 class="block-label" data-i18n="edu.schoolLabel">Koulutus</h3>
+            <p class="edu-institution" data-i18n="edu.institution">LUT-yliopisto</p>
+            <p class="edu-full-name" data-i18n="edu.fullName">Lappeenrannan–Lahden teknillinen yliopisto</p>
+            <p class="edu-degree" data-i18n="edu.degree">Kauppatieteet – pääaineena Strateginen rahoitus</p>
+          </div>
+
+          <div class="editorial-block">
+            <h3 class="block-label" data-i18n="skills.label">Keskeinen osaaminen</h3>
+            <ul class="clean-list">
+              <li data-i18n="skills.s1">Talousmallinnus &amp; Excel</li>
+              <li data-i18n="skills.s2">Osakeanalyysi &amp; Arvonmääritys</li>
+              <li data-i18n="skills.s3">Data-analytiikka</li>
+              <li data-i18n="skills.s4">Uudet teknologiat</li>
+            </ul>
           </div>
         </div>
+      </div>
+    </section>
 
-        <div class="skill-category">
-          <h3 class="skill-category-title">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-            <span data-i18n="skills.cat3.title">Tiimityö &amp; Johtajuus</span>
-          </h3>
-          <div class="skill-tags">
-            <span class="skill-tag" data-i18n="skills.cat3.s1">Tiimityö &amp; kommunikaatio</span>
-            <span class="skill-tag" data-i18n="skills.cat3.s2">Paineensietokyky</span>
-            <span class="skill-tag" data-i18n="skills.cat3.s3">Analyyttinen ongelmanratkaisu</span>
-            <span class="skill-tag" data-i18n="skills.cat3.s4">Johtajuus &amp; vastuunotto</span>
-            <span class="skill-tag" data-i18n="skills.cat3.s5">Suomi / Englanti / Ruotsi</span>
-          </div>
+    <!-- ========== PROJEKTIT ========== -->
+    <section class="section section-white" id="projects">
+      <div class="container">
+        <div class="section-header-row">
+          <h2 class="section-heading" data-i18n="projects.heading">Projektit</h2>
+          <p class="section-intro" data-i18n="projects.intro">Valikoituja rahoitus-, analyysi- ja teknologiaprojekteja.</p>
+        </div>
+
+        <!-- Projektikortit: helppo päivittää muokkaamalla otsikkoa, kuvausta, työkaluja ja GitHub-linkkiä -->
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-meta" data-i18n="projects.p1.meta">Hackathon · Yrityshaaste</div>
+            <h3 class="project-title" data-i18n="projects.p1.title">Since AI Hackathon – Lindströmin haaste</h3>
+            <p class="project-desc" data-i18n="projects.p1.desc">Tiimityönä toteutettu tekoälypohjainen konsepti ja liiketoimintaratkaisu tekstiilipalvelu- ja kiertotalousyritys Lindströmin haasteeseen.</p>
+            <p class="project-tools"><span class="tools-label" data-i18n="projects.toolsLabel">Työkalut:</span> <span data-i18n="projects.p1.tools">Tekoälyratkaisut, Liiketoimintamallinnus, Tiimityö</span></p>
+            <a href="https://github.com/pintahugo" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="projects.githubLink">GitHub-profiili ↗</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-meta" data-i18n="projects.p2.meta">Rahoitus · Arvonmääritys</div>
+            <h3 class="project-title" data-i18n="projects.p2.title">Osakeanalyysi &amp; DCF-arvonmääritys</h3>
+            <p class="project-desc" data-i18n="projects.p2.desc">Kassavirtapohjainen arvonmääritysmalli ja tilinpäätösanalyysi julkisesti noteeratun yhtiön kannattavuuden, riskien ja arvostustason arviointiin.</p>
+            <p class="project-tools"><span class="tools-label" data-i18n="projects.toolsLabel">Työkalut:</span> <span data-i18n="projects.p2.tools">Excel, Python, Tilinpäätösanalyysi</span></p>
+            <a href="https://github.com/pintahugo" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="projects.repoLink">Tarkastele GitHubissa ↗</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-meta" data-i18n="projects.p3.meta">Teknologia · Web-kehitys</div>
+            <h3 class="project-title" data-i18n="projects.p3.title">Henkilökohtainen portfolio</h3>
+            <p class="project-desc" data-i18n="projects.p3.desc">Käsintehty, kevyt ja responsiivinen verkkosivusto puhtaalla HTML5-, CSS- ja JavaScript-toteutuksella ilman ulkoisia kirjastoja.</p>
+            <p class="project-tools"><span class="tools-label" data-i18n="projects.toolsLabel">Työkalut:</span> <span>HTML5, CSS3, JavaScript, GitHub Pages</span></p>
+            <a href="https://github.com/pintahugo/hugo-website" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="projects.repoLink">Tarkastele GitHubissa ↗</a>
+          </article>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ========== PROJECTS ========== -->
-  <section class="section" id="projects">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-label" data-i18n="projects.label">Projektit</span>
-        <h2 class="section-title" data-i18n="projects.title">Valittuja projekteja</h2>
-        <p class="section-desc" data-i18n="projects.desc">Rahoitus-, analyysi- ja teknologiaprojekteja, joissa olen soveltanut osaamistani käytäntöön.</p>
-      </div>
+    <!-- ========== TAUSTA & MUUT KIINNOSTUKSEN KOHTEET ========== -->
+    <section class="section section-beige" id="background">
+      <div class="container">
+        <h2 class="section-heading" data-i18n="bg.heading">Tausta &amp; Muut kiinnostuksen kohteet</h2>
 
-      <div class="projects-grid">
-        <!-- Project 1: Hackathon -->
-        <article class="project-card featured">
-          <div class="project-badge" data-i18n="projects.p1.badge">Hackathon</div>
-          <h3 class="project-title" data-i18n="projects.p1.title">Since AI Hackathon – Lindströmin haaste</h3>
-          <p class="project-desc" data-i18n="projects.p1.desc">Osallistuin tiimini kanssa Since AI Hackathon -tapahtumaan, jossa ratkoimme Lindströmin liiketoimintahaasteen. Kehitimme tekoälypohjaisen konseptin intensiivisessä tiimityössä todellisen yrityselämän tarpeisiin.</p>
-          <div class="project-tools">
-            <span>AI / ML</span>
-            <span data-i18n="projects.p1.t2">Tiimityö</span>
-            <span data-i18n="projects.p1.t3">Liiketoimintakonsepti</span>
-            <span>Lindström</span>
-          </div>
-        </article>
-
-        <!-- Project 2: Placeholder -->
-        <article class="project-card">
-          <div class="project-badge" data-i18n="projects.p2.badge">Analyysi</div>
-          <h3 class="project-title" data-i18n="projects.p2.title">Osakeanalyysi &amp; arvonmääritys</h3>
-          <p class="project-desc" data-i18n="projects.p2.desc">DCF-pohjainen arvonmääritysmalli, jolla analysoidaan julkisesti noteeratun yrityksen fundamentteja, kassavirtoja ja kasvuajureita.</p>
-          <div class="project-tools">
-            <span>Excel / Python</span>
-            <span>DCF</span>
-            <span data-i18n="projects.p2.t3">Tilinpäätösanalyysi</span>
-          </div>
-          <a href="https://github.com/pintahugo" target="_blank" rel="noopener noreferrer" class="project-link">
-            <span data-i18n="projects.ghlink">Katso GitHubissa</span>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-          </a>
-        </article>
-
-        <!-- Project 3: Portfolio site -->
-        <article class="project-card">
-          <div class="project-badge" data-i18n="projects.p3.badge">Web-kehitys</div>
-          <h3 class="project-title" data-i18n="projects.p3.title">Henkilökohtainen portfolio</h3>
-          <p class="project-desc" data-i18n="projects.p3.desc">Moderni, responsiivinen portfoliosivusto kielivalitsimella. Suunniteltu ja rakennettu AI-avusteisella kehitysputkella, julkaistu GitHub Pagesiin.</p>
-          <div class="project-tools">
-            <span>HTML / CSS / JS</span>
-            <span>GitHub Pages</span>
-            <span data-i18n="projects.p3.t3">AI-avusteinen kehitys</span>
-          </div>
-          <a href="https://github.com/pintahugo/hugo-website" target="_blank" rel="noopener noreferrer" class="project-link">
-            <span data-i18n="projects.ghlink">Katso GitHubissa</span>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-          </a>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========== BACKGROUND & ACHIEVEMENTS ========== -->
-  <section class="section section-alt" id="background">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-label" data-i18n="bg.label">Tausta &amp; Saavutukset</span>
-        <h2 class="section-title" data-i18n="bg.title">Urheilu, sitoutuminen &amp; harrastukset</h2>
-        <p class="section-desc" data-i18n="bg.desc">Pitkä kilpaurheilutausta on opettanut pitkäjänteisyyttä, paineensietokykyä ja tiimipelaamista – ominaisuuksia, jotka tuon työelämään.</p>
-      </div>
-
-      <div class="background-grid">
-        <!-- Floorball -->
-        <div class="bg-card bg-card-featured">
-          <div class="bg-card-icon">
-            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
-          </div>
-          <h3 data-i18n="bg.floorball.title">Kilpasalibandy</h3>
-          <p class="bg-card-team" data-i18n="bg.floorball.team">SBS Masku / SBS Wirmo -yhteisjoukkue</p>
-          <p class="bg-card-body" data-i18n="bg.floorball.body">Vuosien kilpaurheilutausta salibandyssa huipputasolla. Joukkueurheilu on opettanut vastuunottoa, nopeaa päätöksentekoa ja kykyä suoriutua paineen alla.</p>
-          <div class="achievement-badges">
-            <div class="achievement">
-              <span class="achievement-icon">🥈</span>
-              <div>
-                <strong data-i18n="bg.floorball.a1">3× SM-hopea</strong>
-                <span data-i18n="bg.floorball.a1y">2019, 2022, 2023</span>
-              </div>
+        <div class="two-col-grid">
+          <div class="editorial-block">
+            <h3 class="block-label" data-i18n="bg.sportsLabel">Kilpaurheilu</h3>
+            <p class="bg-lead" data-i18n="bg.sportsTitle">Salibandy — SBS Masku / SBS Wirmo yhteisjoukkue</p>
+            <p class="bg-body" data-i18n="bg.sportsDesc">Pitkä joukkueurheilutausta kilpatasolla on kehittänyt pitkäjänteisyyttä, paineensietokykyä sekä tavoitteellista toimintaa osana joukkuetta.</p>
+            <div class="achievement-callout">
+              <span class="achievement-label" data-i18n="bg.achievementsLabel">Saavutukset</span>
+              <p class="achievement-value" data-i18n="bg.achievementsValue">3x SM-hopea (2019, 2022 ja 2023)</p>
             </div>
           </div>
-        </div>
 
-        <!-- Other interests -->
-        <div class="bg-card">
-          <div class="bg-card-icon">
-            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg>
+          <div class="editorial-block">
+            <h3 class="block-label" data-i18n="bg.leisureLabel">Vapaa-aika</h3>
+            <ul class="clean-list">
+              <li data-i18n="bg.l1">Aktiivinen kuntosaliharjoittelu</li>
+              <li data-i18n="bg.l2">Monipuolinen urheilu</li>
+              <li data-i18n="bg.l3">Pitkäjänteinen osakesijoittaminen</li>
+            </ul>
           </div>
-          <h3 data-i18n="bg.other.title">Muut harrastukset</h3>
-          <ul class="bg-list">
-            <li data-i18n="bg.other.i1">Aktiivinen kuntosaliharjoittelu &amp; monipuolinen urheilu</li>
-            <li data-i18n="bg.other.i2">Pitkäjänteinen osakesijoittaminen</li>
-            <li data-i18n="bg.other.i3">Teknologia- ja markkinauutisten seuraaminen</li>
-          </ul>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ========== CONTACT ========== -->
-  <section class="section" id="contact">
-    <div class="container">
-      <div class="contact-wrapper">
-        <div class="section-header">
-          <span class="section-label" data-i18n="contact.label">Yhteystiedot</span>
-          <h2 class="section-title" data-i18n="contact.title">Otetaan yhteyttä</h2>
-          <p class="section-desc" data-i18n="contact.desc">Etsin aktiivisesti kesäharjoittelupaikkaa 2027. Kerron mielelläni lisää osaamisestani ja motivaatiostani – laita rohkeasti viestiä!</p>
-        </div>
+    <!-- ========== YHTEYSTIEDOT ========== -->
+    <section class="section section-white" id="contact">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-intro">
+            <h2 class="section-heading" data-i18n="contact.heading">Yhteystiedot</h2>
+            <p class="section-intro" data-i18n="contact.intro">Keskustelen mielelläni ensi kesän harjoittelupaikoista ja yhteistyömahdollisuuksista.</p>
+          </div>
 
-        <div class="contact-cards">
-          <!-- Email -->
-          <a href="mailto:hugo.pinta@icloud.com" class="contact-card">
-            <div class="contact-card-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <dl class="contact-list">
+            <div class="contact-row">
+              <dt data-i18n="contact.emailLabel">Sähköposti</dt>
+              <dd><a href="mailto:hugo.pinta@icloud.com" class="text-link">hugo.pinta@icloud.com</a></dd>
             </div>
-            <span class="contact-card-label" data-i18n="contact.email">Sähköposti</span>
-            <span class="contact-card-value">hugo.pinta@icloud.com</span>
-          </a>
-
-          <!-- LinkedIn -->
-          <a href="https://www.linkedin.com/in/hugopinta" target="_blank" rel="noopener noreferrer" class="contact-card">
-            <div class="contact-card-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            <div class="contact-row">
+              <dt>LinkedIn</dt>
+              <dd><a href="https://www.linkedin.com/in/hugopinta" target="_blank" rel="noopener noreferrer" class="text-link">linkedin.com/in/hugopinta ↗</a></dd>
             </div>
-            <span class="contact-card-label">LinkedIn</span>
-            <span class="contact-card-value">linkedin.com/in/hugopinta</span>
-          </a>
-
-          <!-- GitHub -->
-          <a href="https://github.com/pintahugo" target="_blank" rel="noopener noreferrer" class="contact-card">
-            <div class="contact-card-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            <div class="contact-row">
+              <dt>GitHub</dt>
+              <dd><a href="https://github.com/pintahugo" target="_blank" rel="noopener noreferrer" class="text-link">github.com/pintahugo ↗</a></dd>
             </div>
-            <span class="contact-card-label">GitHub</span>
-            <span class="contact-card-value">github.com/pintahugo</span>
-          </a>
+          </dl>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <!-- ========== FOOTER ========== -->
-  <footer class="footer">
-    <div class="container footer-content">
-      <p>© 2026 Hugo Pinta · <span data-i18n="footer.text">Kauppatieteet, Strateginen rahoitus &amp; Uudet teknologiat</span></p>
-      <div class="footer-links">
-        <a href="https://www.linkedin.com/in/hugopinta" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-        </a>
-        <a href="https://github.com/pintahugo" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-        </a>
-        <a href="mailto:hugo.pinta@icloud.com" aria-label="Email">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-        </a>
-      </div>
+  <!-- ========== ALATUNNISTE ========== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Hugo Pinta</p>
+      <p data-i18n="footer.note">Turku · Kauppatieteet (Strateginen rahoitus)</p>
     </div>
   </footer>
 
