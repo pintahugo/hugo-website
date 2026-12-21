@@ -4,19 +4,19 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#1B3B2B">
-  <title>Hugo Pinta – Kauppatieteet (Strateginen rahoitus)</title>
+  <title>Hugo Pinta – Portfolio</title>
 
   <!-- SEO -->
-  <meta name="description" content="Hugo Pinta – Kauppatieteiden opiskelija LUT-yliopistossa (Strateginen rahoitus). Rahoitusanalyysi, arvonmääritys ja uudet teknologiat.">
+  <meta name="description" content="Hugo Pintan portfolio – kauppatieteiden opiskelija (LUT-yliopisto, strateginen rahoitus). Työkokemus, projektit, osaaminen ja tausta. Etsin kesäharjoittelupaikkaa rahoituksen, analyysin tai liiketoiminnan kehityksen parista.">
   <meta name="author" content="Hugo Pinta">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://pintahugo.github.io/hugo-website/">
 
   <!-- Open Graph / Linkkijako -->
   <meta property="og:type" content="profile">
-  <meta property="og:site_name" content="Hugo Pinta">
-  <meta property="og:title" content="Hugo Pinta – Kauppatieteet (Strateginen rahoitus)">
-  <meta property="og:description" content="Opiskelen kauppatieteitä LUT-yliopistossa pääaineenani strateginen rahoitus. Etsin ensi kesäksi harjoittelupaikkaa rahoituksen tai liiketoiminnan kehityksen parista.">
+  <meta property="og:site_name" content="Hugo Pinta – Portfolio">
+  <meta property="og:title" content="Hugo Pinta – Portfolio">
+  <meta property="og:description" content="Kauppatieteiden opiskelija (LUT-yliopisto, strateginen rahoitus). Etsin kesäharjoittelupaikkaa rahoituksen, analyysin tai liiketoiminnan kehityksen parista.">
   <meta property="og:url" content="https://pintahugo.github.io/hugo-website/">
   <meta property="og:image" content="https://pintahugo.github.io/hugo-website/profile.jpg">
   <meta property="profile:first_name" content="Hugo">
@@ -24,8 +24,8 @@
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Hugo Pinta – Kauppatieteet (Strateginen rahoitus)">
-  <meta name="twitter:description" content="Kauppatieteiden opiskelija LUT-yliopistossa. Rahoitusanalyysi, arvonmääritys ja uudet teknologiat.">
+  <meta name="twitter:title" content="Hugo Pinta – Portfolio">
+  <meta name="twitter:description" content="Kauppatieteiden opiskelija (LUT-yliopisto, strateginen rahoitus). Etsin kesäharjoittelupaikkaa.">
   <meta name="twitter:image" content="https://pintahugo.github.io/hugo-website/profile.jpg">
 
   <!-- Schema.org Person -->
@@ -39,6 +39,8 @@
     "url": "https://pintahugo.github.io/hugo-website/",
     "image": "https://pintahugo.github.io/hugo-website/profile.jpg",
     "jobTitle": "Kauppatieteiden opiskelija (Strateginen rahoitus)",
+    "email": "mailto:hugo.pinta@icloud.com",
+    "knowsLanguage": ["fi", "en", "sv", "it"],
     "alumniOf": {
       "@type": "CollegeOrUniversity",
       "name": "LUT-yliopisto",
@@ -68,10 +70,16 @@
   <!-- ========== YLÄPALKKI ========== -->
   <header class="site-header" id="top">
     <div class="container header-inner">
-      <a href="#top" class="brand">Hugo Pinta</a>
+      <a href="#top" class="brand">
+        <span>Hugo Pinta</span>
+        <span class="brand-sep" aria-hidden="true">/</span>
+        <span class="brand-tag" data-i18n="nav.portfolio">Portfolio</span>
+      </a>
 
       <div class="header-right">
         <nav class="site-nav" id="site-nav" aria-label="Päänavigaatio">
+          <a href="#education" data-i18n="nav.profile">Koulutus</a>
+          <a href="#experience" data-i18n="nav.experience">Kokemus</a>
           <a href="#projects" data-i18n="nav.projects">Projektit</a>
           <a href="#background" data-i18n="nav.background">Tausta</a>
           <a href="#contact" data-i18n="nav.contact">Yhteystiedot</a>
@@ -97,9 +105,10 @@
     <section class="section section-white hero">
       <div class="container hero-grid">
         <div class="hero-content">
+          <p class="hero-kicker" data-i18n="hero.kicker">Portfolio · Turku</p>
           <h1 class="hero-name">Hugo Pinta</h1>
-          <p class="hero-subtitle" data-i18n="hero.subtitle">Kauppatieteet (Strateginen rahoitus) | Rahoitus &amp; Uudet Teknologiat</p>
-          <p class="hero-lead" data-i18n="hero.lead">Opiskelen kauppatieteitä LUT-yliopistossa pääaineenani strateginen rahoitus. Keskityn opinnoissani ja vapaa-ajallani rahoitusanalyysiin, arvonmääritykseen sekä uusien teknologioiden hyödyntämiseen liiketoiminnassa. Etsin parhaillaan ensi kesäksi harjoittelupaikkaa rahoituksen tai liiketoiminnan kehityksen parista.</p>
+          <p class="hero-subtitle" data-i18n="hero.subtitle">Kauppatieteiden opiskelija (Strateginen rahoitus) | LUT-yliopisto</p>
+          <p class="hero-lead" data-i18n="hero.lead">Tavoitteellinen 3. vuoden kauppatieteiden opiskelija (LUT-yliopisto, strateginen rahoitus). Etsin kesäharjoittelupaikkaa rahoituksen, analyysin tai liiketoiminnan kehityksen parista. Kokemukseni yrittäjyydestä, myynnistä ja GMP-tuotantoympäristöstä on hionut tarkkuutta, vastuullisuutta ja itsenäistä työotetta.</p>
           <div class="hero-actions">
             <a href="#contact" class="btn btn-primary" data-i18n="hero.ctaContact">Ota yhteyttä</a>
             <a href="cv.pdf" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" data-i18n="hero.ctaCv">Lataa CV (PDF)</a>
@@ -112,7 +121,7 @@
       </div>
     </section>
 
-    <!-- ========== KOULUTUS & OSAAMINEN ========== -->
+    <!-- ========== KOULUTUS, OSAAMINEN & KIELITAITO ========== -->
     <section class="section section-beige" id="education">
       <div class="container">
         <h2 class="section-heading" data-i18n="edu.heading">Koulutus &amp; Osaaminen</h2>
@@ -122,94 +131,162 @@
             <h3 class="block-label" data-i18n="edu.schoolLabel">Koulutus</h3>
             <p class="edu-institution" data-i18n="edu.institution">LUT-yliopisto</p>
             <p class="edu-full-name" data-i18n="edu.fullName">Lappeenrannan–Lahden teknillinen yliopisto</p>
-            <p class="edu-degree" data-i18n="edu.degree">Kauppatieteet – pääaineena Strateginen rahoitus</p>
+            <p class="edu-degree" data-i18n="edu.degree">Kauppatieteet, 3. vsk (2024–2027)</p>
+            <p class="edu-major" data-i18n="edu.major">Pääaine: Strateginen rahoitus</p>
+
+            <h3 class="block-label block-gap" data-i18n="edu.coursesLabel">Keskeisiä kursseja</h3>
+            <ul class="clean-list">
+              <li class="list-row"><span data-i18n="edu.c1">Numerical Programming</span><span class="grade">5/5</span></li>
+              <li class="list-row"><span data-i18n="edu.c2">Mikroteoria</span><span class="grade">5/5</span></li>
+              <li class="list-row"><span data-i18n="edu.c3">Kansantaloustiede</span><span class="grade">5/5</span></li>
+              <li class="list-row"><span data-i18n="edu.c4">Hankintatoimi</span><span class="grade">5/5</span></li>
+              <li class="list-row"><span data-i18n="edu.c5">Business Writing</span><span class="grade">5/5</span></li>
+              <li class="list-row"><span data-i18n="edu.c6">Tilastollisen tutkimuksen perusteet</span><span class="grade">4/5</span></li>
+            </ul>
           </div>
 
           <div class="editorial-block">
-            <h3 class="block-label" data-i18n="skills.label">Keskeinen osaaminen</h3>
+            <h3 class="block-label" data-i18n="skills.label">Osaaminen</h3>
             <ul class="clean-list">
-              <li data-i18n="skills.s1">Talousmallinnus &amp; Excel</li>
-              <li data-i18n="skills.s2">Osakeanalyysi &amp; Arvonmääritys</li>
-              <li data-i18n="skills.s3">Data-analytiikka</li>
-              <li data-i18n="skills.s4">Uudet teknologiat</li>
+              <li data-i18n="skills.s1">Strateginen rahoitus &amp; DCF</li>
+              <li data-i18n="skills.s2">Tilinpäätösanalyysi &amp; sijoittaminen</li>
+              <li data-i18n="skills.s3">Numeerinen ohjelmointi &amp; AI</li>
+              <li data-i18n="skills.s4">Myynti, asiakaspalvelu &amp; yrittäjyys</li>
             </ul>
+
+            <h3 class="block-label block-gap" data-i18n="lang.label">Kielitaito</h3>
+            <dl class="kv-list">
+              <div class="kv-row"><dt data-i18n="lang.fi">Suomi</dt><dd data-i18n="lang.fiLevel">Äidinkieli</dd></div>
+              <div class="kv-row"><dt data-i18n="lang.en">Englanti</dt><dd data-i18n="lang.enLevel">Erinomainen</dd></div>
+              <div class="kv-row"><dt data-i18n="lang.sv">Ruotsi</dt><dd data-i18n="lang.svLevel">Hyvä</dd></div>
+              <div class="kv-row"><dt data-i18n="lang.it">Italia</dt><dd data-i18n="lang.itLevel">Alkeet</dd></div>
+            </dl>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ========== PROJEKTIT ========== -->
-    <section class="section section-white" id="projects">
+    <!-- ========== TYÖKOKEMUS ========== -->
+    <section class="section section-white" id="experience">
       <div class="container">
         <div class="section-header-row">
-          <h2 class="section-heading" data-i18n="projects.heading">Projektit</h2>
-          <p class="section-intro" data-i18n="projects.intro">Valikoituja rahoitus-, analyysi- ja teknologiaprojekteja.</p>
+          <h2 class="section-heading" data-i18n="exp.heading">Työkokemus</h2>
+          <p class="section-intro" data-i18n="exp.intro">Kokemusta yrittäjyydestä, myynnistä, asiakaspalvelusta ja laatukriittisestä tuotantoympäristöstä.</p>
         </div>
 
-        <!-- Projektikortit: helppo päivittää muokkaamalla otsikkoa, kuvausta, työkaluja ja GitHub-linkkiä -->
-        <div class="projects-grid">
-          <article class="project-card">
-            <div class="project-meta" data-i18n="projects.p1.meta">Hackathon · Yrityshaaste</div>
-            <h3 class="project-title" data-i18n="projects.p1.title">Since AI Hackathon – Lindströmin haaste</h3>
-            <p class="project-desc" data-i18n="projects.p1.desc">Tiimityönä toteutettu tekoälypohjainen konsepti ja liiketoimintaratkaisu tekstiilipalvelu- ja kiertotalousyritys Lindströmin haasteeseen.</p>
-            <p class="project-tools"><span class="tools-label" data-i18n="projects.toolsLabel">Työkalut:</span> <span data-i18n="projects.p1.tools">Tekoälyratkaisut, Liiketoimintamallinnus, Tiimityö</span></p>
-            <a href="https://github.com/pintahugo" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="projects.githubLink">GitHub-profiili ↗</a>
+        <div class="exp-list">
+          <article class="exp-item">
+            <h3 class="exp-role" data-i18n="exp.e1.role">Kevytyrittäjä (ajoneuvonsiirrot)</h3>
+            <p class="exp-date" data-i18n="exp.e1.date">09/2024 – nykyhetki</p>
+            <p class="exp-company">Flovi, Risto Reipas &amp; Bahn Express</p>
+            <p class="exp-desc" data-i18n="exp.e1.desc">Toteuttanut itsenäisesti ~100 ajoneuvonsiirtoa vastaten aikatauluista, ajoneuvojen huolellisesta käsittelystä, laskutuksesta ja asiakasrajapinnasta.</p>
           </article>
 
-          <article class="project-card">
-            <div class="project-meta" data-i18n="projects.p2.meta">Rahoitus · Arvonmääritys</div>
-            <h3 class="project-title" data-i18n="projects.p2.title">Osakeanalyysi &amp; DCF-arvonmääritys</h3>
-            <p class="project-desc" data-i18n="projects.p2.desc">Kassavirtapohjainen arvonmääritysmalli ja tilinpäätösanalyysi julkisesti noteeratun yhtiön kannattavuuden, riskien ja arvostustason arviointiin.</p>
-            <p class="project-tools"><span class="tools-label" data-i18n="projects.toolsLabel">Työkalut:</span> <span data-i18n="projects.p2.tools">Excel, Python, Tilinpäätösanalyysi</span></p>
-            <a href="https://github.com/pintahugo" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="projects.repoLink">Tarkastele GitHubissa ↗</a>
+          <article class="exp-item">
+            <h3 class="exp-role" data-i18n="exp.e2.role">Vaatemyyjä</h3>
+            <p class="exp-date">06/2026 – 08/2026</p>
+            <p class="exp-company">Jack &amp; Jones</p>
+            <p class="exp-desc" data-i18n="exp.e2.desc">Aktiivinen myyntityö, asiakkaiden tarpeiden kartoitus ja henkilökohtainen asiakaspalvelu myymäläympäristössä.</p>
           </article>
 
-          <article class="project-card">
-            <div class="project-meta" data-i18n="projects.p3.meta">Teknologia · Web-kehitys</div>
-            <h3 class="project-title" data-i18n="projects.p3.title">Henkilökohtainen portfolio</h3>
-            <p class="project-desc" data-i18n="projects.p3.desc">Käsintehty, kevyt ja responsiivinen verkkosivusto puhtaalla HTML5-, CSS- ja JavaScript-toteutuksella ilman ulkoisia kirjastoja.</p>
-            <p class="project-tools"><span class="tools-label" data-i18n="projects.toolsLabel">Työkalut:</span> <span>HTML5, CSS3, JavaScript, GitHub Pages</span></p>
-            <a href="https://github.com/pintahugo/hugo-website" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="projects.repoLink">Tarkastele GitHubissa ↗</a>
+          <article class="exp-item">
+            <h3 class="exp-role">Gymhost</h3>
+            <p class="exp-date">03/2025 – 06/2026</p>
+            <p class="exp-company">Fitness24Seven</p>
+            <p class="exp-desc" data-i18n="exp.e3.desc">Asiakaskokemus, jäsenneuvonta sekä kuntosalin päivittäisestä toiminnasta ja yleisestä siisteydestä vastaaminen.</p>
+          </article>
+
+          <article class="exp-item">
+            <h3 class="exp-role" data-i18n="exp.e4.role">Varaston ja punnituksen työntekijä</h3>
+            <p class="exp-date">08/2022 – 12/2023</p>
+            <p class="exp-company">Orion Pharma Oyj</p>
+            <p class="exp-desc" data-i18n="exp.e4.desc">Työskentely tarkkuutta vaativassa lääkealan tuotantoympäristössä GMP-standardien mukaisesti (dokumentointi ja laatukriittiset prosessit).</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ========== TAUSTA & MUUT KIINNOSTUKSEN KOHTEET ========== -->
-    <section class="section section-beige" id="background">
+    <!-- ========== PROJEKTIT & TAPAHTUMAT ========== -->
+    <section class="section section-beige" id="projects">
       <div class="container">
-        <h2 class="section-heading" data-i18n="bg.heading">Tausta &amp; Muut kiinnostuksen kohteet</h2>
+        <div class="section-header-row">
+          <h2 class="section-heading" data-i18n="projects.heading">Projektit &amp; Tapahtumat</h2>
+          <p class="section-intro" data-i18n="projects.intro">Rahoitusanalyysiä, tiimityötä ja omia ohjelmistoprojekteja.</p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-meta" data-i18n="projects.p1.meta">Rahoitus · Arvonmääritys · 2026</div>
+            <h3 class="project-title" data-i18n="projects.p1.title">Orion Oyj – Tilinpäätös- ja osakeanalyysi 2026</h3>
+            <p class="project-desc" data-i18n="projects.p1.desc">Itsenäinen tilinpäätös- ja DCF-arvonmääritysanalyysi (Excel &amp; raportti, 2023–2026E), jossa yhdistyvät rahoitusmallinnus, herkkyysanalyysi ja käytännön GMP-tuotantotuntemus.</p>
+            <p class="project-tools"><span class="tools-label" data-i18n="projects.toolsLabel">Työkalut:</span> <span data-i18n="projects.p1.tools">Excel, DCF, Herkkyysanalyysi, Tilinpäätösanalyysi</span></p>
+          </article>
+
+          <article class="project-card">
+            <div class="project-meta" data-i18n="projects.p2.meta">Hackathon · Turku</div>
+            <h3 class="project-title" data-i18n="projects.p2.title">Since AI Hackathon – Lindström-haaste</h3>
+            <p class="project-desc" data-i18n="projects.p2.desc">Monialaisessa tiimissä raakadatan jäsentäminen luettavaan ja visuaaliseen muotoon asiakkaan lisäarvon konkretisoimiseksi; toteutimme toimivan tekoälyprototyypin.</p>
+            <p class="project-tools"><span class="tools-label" data-i18n="projects.toolsLabel">Työkalut:</span> <span data-i18n="projects.p2.tools">Tekoäly, Datan visualisointi, Tiimityö</span></p>
+          </article>
+
+          <article class="project-card">
+            <div class="project-meta" data-i18n="projects.p3.meta">Oma projekti · Python</div>
+            <h3 class="project-title">Market Tracker</h3>
+            <p class="project-desc" data-i18n="projects.p3.desc">Python-työkalu osakkeiden kurssien ja valuaatiokertoimien (mm. P/E, osinkotuotto, markkina-arvo) seurantaan sekä markkinakatsausten tuottamiseen.</p>
+            <p class="project-tools"><span class="tools-label" data-i18n="projects.toolsLabel">Työkalut:</span> <span>Python, yfinance, uv</span></p>
+            <a href="https://github.com/pintahugo/market-tracker" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="projects.repoLink">Tarkastele GitHubissa ↗</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-meta" data-i18n="projects.p4.meta">Oma projekti · Web-sovellus</div>
+            <h3 class="project-title" data-i18n="projects.p4.title">Kalori- ja Makrovahti</h3>
+            <p class="project-desc" data-i18n="projects.p4.desc">Selainpohjainen sovellus ravinnon, painonkehityksen ja salitreenien seurantaan. Tiedot tallentuvat vain käyttäjän omalle laitteelle.</p>
+            <p class="project-tools"><span class="tools-label" data-i18n="projects.toolsLabel">Työkalut:</span> <span>JavaScript, HTML5, CSS3, PWA</span></p>
+            <a href="https://github.com/pintahugo/Kalorilaskuri" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="projects.repoLink">Tarkastele GitHubissa ↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TAUSTA, URHEILU & VAPAA-AIKA ========== -->
+    <section class="section section-white" id="background">
+      <div class="container">
+        <h2 class="section-heading" data-i18n="bg.heading">Tausta &amp; Vapaa-aika</h2>
 
         <div class="two-col-grid">
           <div class="editorial-block">
-            <h3 class="block-label" data-i18n="bg.sportsLabel">Kilpaurheilu</h3>
-            <p class="bg-lead" data-i18n="bg.sportsTitle">Salibandy — SBS Masku / SBS Wirmo yhteisjoukkue</p>
+            <h3 class="block-label" data-i18n="bg.sportsLabel">Urheilu</h3>
+            <p class="bg-lead" data-i18n="bg.sportsTitle">Salibandy — SBS Masku / SBS Wirmo</p>
             <p class="bg-body" data-i18n="bg.sportsDesc">Pitkä joukkueurheilutausta kilpatasolla on kehittänyt pitkäjänteisyyttä, paineensietokykyä sekä tavoitteellista toimintaa osana joukkuetta.</p>
             <div class="achievement-callout">
               <span class="achievement-label" data-i18n="bg.achievementsLabel">Saavutukset</span>
-              <p class="achievement-value" data-i18n="bg.achievementsValue">3x SM-hopea (2019, 2022 ja 2023)</p>
+              <p class="achievement-value" data-i18n="bg.achievementsValue">3× SM-hopea (2019, 2022, 2023)</p>
             </div>
+
+            <h3 class="block-label block-gap" data-i18n="bg.leisureLabel">Harrastukset</h3>
+            <ul class="clean-list">
+              <li data-i18n="bg.l1">Kuntosali</li>
+              <li data-i18n="bg.l2">Osakesijoittaminen</li>
+              <li data-i18n="bg.l3">Sulkapallo</li>
+            </ul>
           </div>
 
           <div class="editorial-block">
-            <h3 class="block-label" data-i18n="bg.leisureLabel">Vapaa-aika</h3>
-            <ul class="clean-list">
-              <li data-i18n="bg.l1">Aktiivinen kuntosaliharjoittelu</li>
-              <li data-i18n="bg.l2">Monipuolinen urheilu</li>
-              <li data-i18n="bg.l3">Pitkäjänteinen osakesijoittaminen</li>
-            </ul>
+            <h3 class="block-label" data-i18n="bg.militaryLabel">Varusmiespalvelus</h3>
+            <p class="bg-lead" data-i18n="bg.militaryTitle">Asepalvelus (01/2024 – 08/2024)</p>
+            <p class="bg-body" data-i18n="bg.militaryDesc">Suoritettu EA 1- ja EA 2 -ensiapukoulutukset sekä STCW-palokoulutus.</p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ========== YHTEYSTIEDOT ========== -->
-    <section class="section section-white" id="contact">
+    <section class="section section-beige" id="contact">
       <div class="container">
         <div class="contact-layout">
           <div class="contact-intro">
             <h2 class="section-heading" data-i18n="contact.heading">Yhteystiedot</h2>
-            <p class="section-intro" data-i18n="contact.intro">Keskustelen mielelläni ensi kesän harjoittelupaikoista ja yhteistyömahdollisuuksista.</p>
+            <p class="section-intro" data-i18n="contact.intro">Keskustelen mielelläni kesäharjoittelupaikoista ja yhteistyömahdollisuuksista.</p>
           </div>
 
           <dl class="contact-list">
@@ -225,6 +302,10 @@
               <dt>GitHub</dt>
               <dd><a href="https://github.com/pintahugo" target="_blank" rel="noopener noreferrer" class="text-link">github.com/pintahugo ↗</a></dd>
             </div>
+            <div class="contact-row">
+              <dt data-i18n="contact.refsLabel">Suosittelijat</dt>
+              <dd data-i18n="contact.refsValue">Saatavilla pyydettäessä</dd>
+            </div>
           </dl>
         </div>
       </div>
@@ -235,7 +316,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <p>© 2026 Hugo Pinta</p>
-      <p data-i18n="footer.note">Turku · Kauppatieteet (Strateginen rahoitus)</p>
+      <p data-i18n="footer.note">Portfolio · Turku · Kauppatieteet (Strateginen rahoitus)</p>
     </div>
   </footer>
 

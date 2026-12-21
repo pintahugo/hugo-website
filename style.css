@@ -601,3 +601,138 @@ ul, dl {
     align-items: flex-start;
   }
 }
+
+/* ==========================================================================
+   Lisäykset: portfolio-ilme, työkokemus, kielitaito, kurssit
+   ========================================================================== */
+
+.brand {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+
+.brand-sep {
+  color: var(--border);
+  font-weight: 400;
+}
+
+.brand-tag {
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+}
+
+.hero-kicker {
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+  margin-bottom: 1rem;
+}
+
+.block-gap {
+  margin-top: 2.5rem;
+}
+
+.edu-major {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+.list-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.list-row .grade {
+  font-weight: 600;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+/* Avain–arvo-lista (kielitaito) */
+.kv-list {
+  border-top: 1px solid var(--border);
+}
+
+.kv-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.kv-row dt {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.kv-row dd {
+  color: var(--text-secondary);
+}
+
+/* Työkokemus */
+.exp-list {
+  border-top: 1px solid var(--border);
+}
+
+.exp-item {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.2rem 2rem;
+  padding: 1.6rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.exp-role {
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.exp-date {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--accent);
+  white-space: nowrap;
+  text-align: right;
+}
+
+.exp-company {
+  grid-column: 1 / -1;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-bottom: 0.5rem;
+}
+
+.exp-desc {
+  grid-column: 1 / -1;
+  max-width: 70ch;
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 720px) {
+  .exp-item {
+    grid-template-columns: 1fr;
+  }
+
+  .exp-date {
+    text-align: left;
+  }
+
+  .brand-sep,
+  .brand-tag {
+    display: none;
+  }
+}
