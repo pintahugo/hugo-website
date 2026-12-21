@@ -89,7 +89,7 @@ const translations = {
     'bg.l2': 'Osakesijoittaminen',
     'bg.l3': 'Sulkapallo',
     'bg.militaryLabel': 'Varusmiespalvelus',
-    'bg.militaryTitle': 'Asepalvelus (01/2024 – 08/2024)',
+    'bg.militaryTitle': 'Asepalvelus (01/2024 – 09/2024)',
     'bg.militaryDesc': 'Suoritettu EA 1- ja EA 2 -ensiapukoulutukset sekä STCW-palokoulutus.',
 
     'contact.heading': 'Yhteystiedot',
@@ -185,7 +185,7 @@ const translations = {
     'bg.l2': 'Stock investing',
     'bg.l3': 'Badminton',
     'bg.militaryLabel': 'Military service',
-    'bg.militaryTitle': 'Conscript service (01/2024 – 08/2024)',
+    'bg.militaryTitle': 'Conscript service (01/2024 – 09/2024)',
     'bg.militaryDesc': 'Completed EA 1 and EA 2 first aid training and STCW fire safety training.',
 
     'contact.heading': 'Contact',
